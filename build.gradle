@@ -58,6 +58,10 @@ dependencies {
 }
 
 processResources {
+    inputs.property "version", MOD_VERSION
+    inputs.property "minecraft_version", MINECRAFT_VERSION
+    inputs.property "loader_version", FABRIC_VERSION
+
     filesMatching("fabric.mod.json") {
         expand "mod_id": MOD_ID,
                 "name": MOD_NAME,
@@ -67,6 +71,7 @@ processResources {
                 "loader_version": FABRIC_VERSION
     }
 }
+
 
 def targetJavaVersion = 25
 tasks.withType(JavaCompile).configureEach {
