@@ -1,4 +1,12 @@
-/.idea/
-/.gradle/
-/build/
+# Gradle / build output
+.gradle/
+.stonecutter/
+build/
+out/
+
+# Dev client working directory
 run/
+
+# IDE
+.idea/
+*.iml
